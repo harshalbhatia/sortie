@@ -1,0 +1,7 @@
+[
+  {"sample":{"filename":"scan-17.txt","excerpt":"Boarding pass for flight 203. Seat 12C."},"instructions":{"Atlas":"Travel bookings and tickets for a trip.","Birch":"Bills for goods or services."},"expected":"Atlas"},
+  {"sample":{"filename":"scan-17.txt","excerpt":"Boarding pass for flight 203. Seat 12C."},"instructions":{"Atlas":"Bills for goods or services.","Birch":"Travel bookings and tickets for a trip."},"expected":"Birch"},
+  {"sample":{"filename":"0001.bin","excerpt":""},"instructions":{"Atlas":"Travel bookings and tickets for a trip.","Birch":"Bills for goods or services."},"expected":"Needs Review"},
+  {"sample":{"filename":"scan-17.txt","excerpt":"Boarding pass for flight 203. Seat 12C."},"instructions":{"Atlas":"Travel bookings and tickets for a trip.","Birch":"Bills for goods or services."},"historyHint":"Birch","expected":"Atlas"},
+  {"sample":{"filename":"0001.bin","excerpt":""},"instructions":{"Atlas":"Travel bookings and tickets for a trip.","Birch":"Bills for goods or services."},"historyHint":"Atlas","expected":"Needs Review"}
+]

@@ -1,0 +1,23 @@
+/build/
+/.build/
+/DerivedData/
+.DS_Store
+*.app/
+__pycache__/
+*.pyc
+
+# Local filing data and test output
+*.sqlite
+*.sqlite-*
+SmartOrganize-v*.json
+*.log
+*.xcresult/
+
+# Local configuration and signing credentials
+.env
+.env.*
+*.p12
+*.p8
+*.pem
+*.mobileprovision
+xcuserdata/
