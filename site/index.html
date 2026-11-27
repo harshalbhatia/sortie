@@ -23,7 +23,7 @@
     <div class="wrap hero-inner">
       <div class="hero-copy">
         <h1 id="intro">Sort any folder.<br>Send nothing.</h1>
-        <p>{{app}} sorts loose files in any Finder folder you choose. It has no network access, so it cannot send your files anywhere. You see every move and approve it first.</p>
+        <p>{{app}} sorts loose files in any Finder folder you choose. Apple’s on-device model suggests a place for each file. It has no network access, so it cannot send your files anywhere. You see every move and approve it first.</p>
         <a class="button" href="{{download_url}}"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2v9M5 7.5 9 11.5 13 7.5M3 15h12"/></svg>Download for Mac</a>
         <ul class="hero-strip"><li>Runs in the macOS sandbox with no network access.</li></ul>
         <div class="compat">Apple silicon <span aria-hidden="true">/</span> macOS {{macos}} or later <span aria-hidden="true">/</span> <a href="#install">Not notarized: see install notes</a></div>
@@ -41,12 +41,12 @@
       <ul class="privacy-points">
         <li><span class="point-mark" aria-hidden="true">01</span><h3>No network access</h3><p>The signed app does not ask for permission to connect to the internet. The macOS sandbox enforces this.</p></li>
         <li><span class="point-mark" aria-hidden="true">02</span><h3>Only the folders you choose</h3><p>{{app}} can open a folder only after you select it in Finder. It cannot read the rest of your Mac.</p></li>
-        <li><span class="point-mark" aria-hidden="true">03</span><h3>Sorting on device</h3><p>Names, file types and a short local excerpt identify each file. Duplicate checks compare bytes on this Mac.</p></li>
+        <li><span class="point-mark" aria-hidden="true">03</span><h3>Sorting on device</h3><p>Names, file types and a short local excerpt identify each file. Apple’s on-device model helps with unclear files. Duplicate checks compare bytes on this Mac.</p></li>
         <li><span class="point-mark" aria-hidden="true">04</span><h3>History in a local file</h3><p>Receipts and filing history stay in a local database. You can restore any move.</p></li>
       </ul>
       <div class="model-note">
         <h3>Apple’s on-device model</h3>
-        <p>The Apple model build of {{app}} uses Apple’s Foundation Models framework. The model runs on your Mac. It reads unclear documents and suggests a folder. Each suggestion must cite evidence from the file. <a href="{{source_url}}">Build it from source</a>.</p>
+        <p>{{app}} uses Apple’s Foundation Models framework. The model runs on your Mac. It reads unclear documents and suggests a folder. Each suggestion must cite evidence from the file. Turn on Apple Intelligence to use it. Without it, {{app}} uses rules only.</p>
       </div>
     </div>
   </section>
@@ -95,7 +95,7 @@
     </dl>
   </section>
   <section class="project wrap" id="project" aria-labelledby="project-title">
-    <div class="project-intro"><img src="assets/mark.png" width="66" height="66" loading="lazy" alt=""><h2 id="project-title">Get {{app}}.</h2><p>A native Swift app. This build has no network access and no AI model. Previews and history are made and kept on your Mac.</p>
+    <div class="project-intro"><img src="assets/mark.png" width="66" height="66" loading="lazy" alt=""><h2 id="project-title">Get {{app}}.</h2><p>A native Swift app with Apple’s on-device model. It has no network access. Suggestions, previews and history are made and kept on your Mac.</p>
       <a class="button" href="{{download_url}}"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2v9M5 7.5 9 11.5 13 7.5M3 15h12"/></svg>Download for Mac</a>
     </div>
     <div class="project-info"><h3>About this download</h3>
@@ -103,7 +103,7 @@
         <div><dt>Version</dt><dd><a href="{{release_url}}">{{version}}</a></dd></div>
         <div><dt>Requires</dt><dd>Apple silicon, macOS {{macos}}+</dd></div>
         <div><dt>Network access</dt><dd>None (sandbox)</dd></div>
-        <div><dt>Build</dt><dd>Release, rules only</dd></div>
+        <div><dt>Build</dt><dd>Release, Apple on-device model</dd></div>
         <div><dt>Signing</dt><dd>Local, not notarized</dd></div>
         <div><dt>Licence</dt><dd>Sustainable Use License</dd></div>
         <div><dt>Releases</dt><dd><a href="{{releases_url}}">All releases on GitHub</a></dd></div>
