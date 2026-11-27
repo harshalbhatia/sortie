@@ -12,7 +12,7 @@ Sortie proposes where each file should go. You review every move, approve it in 
 ## Why Sortie
 
 - **Preview first.** Nothing moves until you approve the batch.
-- **Fully local.** Sandboxed, with no network entitlement. File contents stay on your Mac.
+- **Fully local.** Apple's on-device model suggests folders. Sandboxed, with no network entitlement. File contents stay on your Mac.
 - **Learns from you.** Files you filed before guide new suggestions.
 - **Undo anything.** Every batch has a receipt, and you can restore any file in it.
 
@@ -39,7 +39,7 @@ flowchart LR
 ```mermaid
 flowchart LR
     F[Files in the chosen folder] --> R[Rules: names, types,<br/>short text excerpt]
-    R -->|unclear| M[Apple on-device model<br/>model build only]
+    R -->|unclear| M[Apple on-device model]
     R --> S[Suggested destination]
     M --> S
     S --> Y[You approve]
@@ -47,7 +47,7 @@ flowchart LR
 
 - Sandboxed. Access is limited to the folders you choose.
 - The release build has **no network client or server entitlement**. A test checks this.
-- The optional model build uses Apple Foundation Models on the Mac. Each result must cite evidence from its input.
+- Suggestions use Apple's on-device model (Foundation Models). Each result must cite evidence from its input. If the model is not available, Sortie uses rules only.
 
 ## Keyboard
 
@@ -66,15 +66,15 @@ Download `Sortie.zip` from [Releases](https://github.com/harshalbhatia/sortie/re
 
 > The app is signed locally and **not notarized**. If macOS blocks the first launch, open **System Settings → Privacy & Security** and click **Open Anyway**.
 
-Requires macOS 26 or later on Apple silicon.
+Requires macOS 26 or later on Apple silicon. Turn on Apple Intelligence for model suggestions.
 
 ## Build from source
 
 Requires the macOS 26 SDK, Swift and Python 3.
 
 ```sh
-sh build.sh release            # build/release/Sortie.app (no AI model)
-sh build.sh development        # build/Sortie.app (uses the Apple on-device model)
+sh build.sh release            # build/release/Sortie.app
+sh build.sh development        # build/Sortie.app ("Sortie Model Preview", separate bundle id)
 open build/release/Sortie.app
 ```
 

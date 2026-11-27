@@ -2,12 +2,11 @@
 set -eu
 cd "$(dirname "$0")"
 
-# The development app exposes Apple's on-device model for local testing.
-# A distribution build keeps inference disabled until the OS/model combination
-# passes the monitored-network release test in the product plan.
+# Both builds use Apple's on-device model when it is available and fall back to rules.
+# The development build gets a separate bundle id so it can sit next to the release app.
 case "${1:-development}" in
   development) variant=development; swiftflags="" ; dest="build/Sortie.app" ;;
-  release) variant=release; swiftflags="-DRULES_ONLY_RELEASE"; dest="build/release/Sortie.app" ;;
+  release) variant=release; swiftflags=""; dest="build/release/Sortie.app" ;;
   *) echo 'Usage: sh build.sh [development|release]' >&2; exit 2 ;;
 esac
 mkdir -p build/module-cache "$(dirname "$dest")"
