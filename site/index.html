@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e4dbeb">
+  <title>{{app}} — a local file organizer for Mac</title>
+  <meta name="description" content="A Mac app that sorts loose files in any Finder folder. No network access, no account. You approve each batch and can restore any move.">
+  <link rel="icon" href="assets/mark.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="gallery.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap mast-inner">
+    <a class="brand" href="#top" aria-label="{{app}} home"><img src="assets/mark.png" width="40" height="40" alt=""><span>{{app}}</span></a>
+    <nav aria-label="Main navigation"><a href="#privacy">Privacy</a><a href="#screens">Screenshots</a><a class="nav-source" href="{{source_url}}">{{nav_source}}</a><a class="nav-download" href="{{download_url}}">Download <svg aria-hidden="true" width="16" height="16" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2v9M5 7.5 9 11.5 13 7.5M3 15h12"/></svg></a></nav>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="intro">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <h1 id="intro">Sort any folder.<br>Send nothing.</h1>
+        <p>{{app}} sorts loose files in any Finder folder you choose. It has no network access, so it cannot send your files anywhere. You see every move and approve it first.</p>
+        <a class="button" href="{{download_url}}"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2v9M5 7.5 9 11.5 13 7.5M3 15h12"/></svg>Download for Mac</a>
+        <ul class="hero-strip"><li>Runs in the macOS sandbox with no network access.</li></ul>
+        <div class="compat">Apple silicon <span aria-hidden="true">/</span> macOS {{macos}} or later <span aria-hidden="true">/</span> <a href="#install">Not notarized: see install notes</a></div>
+      </div>
+      <div class="hero-art"><img src="assets/downloads-folder.webp" width="1120" height="840" fetchpriority="high" alt="A yellow Downloads folder holding a receipt, a photo and a page of notes."></div>
+    </div>
+  </section>
+  <section class="privacy" id="privacy" aria-labelledby="privacy-title">
+    <div class="wrap">
+      <div class="privacy-head">
+        <p class="eyebrow">Private by design</p>
+        <h2 id="privacy-title">Your files stay<br>on your Mac.</h2>
+        <p>{{app}} does all of its work on this Mac. It has no network access, no account and no analytics. It uploads nothing.</p>
+      </div>
+      <ul class="privacy-points">
+        <li><span class="point-mark" aria-hidden="true">01</span><h3>No network access</h3><p>The signed app does not ask for permission to connect to the internet. The macOS sandbox enforces this.</p></li>
+        <li><span class="point-mark" aria-hidden="true">02</span><h3>Only the folders you choose</h3><p>{{app}} can open a folder only after you select it in Finder. It cannot read the rest of your Mac.</p></li>
+        <li><span class="point-mark" aria-hidden="true">03</span><h3>Sorting on device</h3><p>Names, file types and a short local excerpt identify each file. Duplicate checks compare bytes on this Mac.</p></li>
+        <li><span class="point-mark" aria-hidden="true">04</span><h3>History in a local file</h3><p>Receipts and filing history stay in a local database. You can restore any move.</p></li>
+      </ul>
+      <div class="model-note">
+        <h3>Apple’s on-device model</h3>
+        <p>The Apple model build of {{app}} uses Apple’s Foundation Models framework. The model runs on your Mac. It reads unclear documents and suggests a folder. Each suggestion must cite evidence from the file. <a href="{{source_url}}">Build it from source</a>.</p>
+      </div>
+    </div>
+  </section>
+  <section class="tour" id="screens" aria-labelledby="tour-title">
+    <div class="wrap">
+    <div class="section-head"><h2 id="tour-title">A look inside.</h2><p>Follow a sample folder from first review to final receipt. Every step runs on your Mac.</p></div>
+    <div class="gallery" data-gallery>
+      <div class="tabs" aria-label="App screenshots" hidden></div>
+      <figure class="screen" id="spread" data-title="Finder spread">
+        <a class="capture" href="assets/finder-spread.webp" aria-label="Enlarge Finder spread"><img src="assets/finder-spread.webp" width="2220" height="1500" alt="The Finder spread shows the same files in two trees, with current paths on the left and proposed folders on the right."><span class="expand" aria-hidden="true"></span></a>
+        <figcaption><strong>See every proposed move.</strong> Compare both paths side by side. Nothing moves until you approve the batch.</figcaption>
+      </figure>
+      <figure class="screen" id="file" data-title="File by file">
+        <a class="capture" href="assets/file-by-file.webp" aria-label="Enlarge file-by-file review"><img src="assets/file-by-file.webp" width="2220" height="1500" loading="lazy" alt="One selected file, its local preview, proposed destination and keyboard commands."><span class="expand" aria-hidden="true"></span></a>
+        <figcaption><strong>Take a closer look.</strong> Use J and K to go through the files. Press Space for a larger preview, drawn on your Mac.</figcaption>
+      </figure>
+      <figure class="screen" id="folders" data-title="Destinations">
+        <a class="capture" href="assets/destinations.webp" aria-label="Enlarge destination selection"><img src="assets/destinations.webp" width="2220" height="1500" loading="lazy" alt="Destination folders with sample filenames, a catch-all setting and filing instructions."><span class="expand" aria-hidden="true"></span></a>
+        <figcaption><strong>Use folders that make sense to you.</strong> Choose destinations and list key phrases for each, such as boarding pass, train ticket.</figcaption>
+      </figure>
+      <figure class="screen" id="receipt" data-title="Receipt">
+        <a class="capture" href="assets/receipt.webp" aria-label="Enlarge the filing receipt"><img src="assets/receipt.webp" width="2220" height="1500" loading="lazy" alt="A filing receipt lists files that moved, went to Finder Trash, or stayed in place."><span class="expand" aria-hidden="true"></span></a>
+        <figcaption><strong>Find any file after the move.</strong> The receipt lists what moved, went to Trash or stayed. Reveal it in Finder.</figcaption>
+      </figure>
+    </div>
+    </div>
+  </section>
+  <section class="details-band" aria-labelledby="detail-title">
+    <div class="wrap"><h2 id="detail-title">You stay in control.</h2><p class="section-sub">Check duplicates and undo any batch.</p>
+      <div class="feature-pair">
+        <article><a class="detail-shot" data-label="Duplicates" href="assets/duplicates.webp" aria-label="Enlarge duplicate review"><img src="assets/duplicates.webp" loading="lazy" width="1040" height="842" alt="Duplicate review lets you choose the copy to keep and stage the other for Finder Trash."><span class="expand" aria-hidden="true"></span></a>
+          <h3>Find the extra copy.</h3><p>{{app}} compares files byte for byte on your Mac. You pick the copy to keep. The extra goes to Finder Trash only after you approve.</p></article>
+        <article><a class="detail-shot" data-label="Restore" href="assets/restore.webp" aria-label="Enlarge restore options"><img src="assets/restore.webp" loading="lazy" width="1040" height="988" alt="The restore sheet lists the current and original locations of selected files."><span class="expand" aria-hidden="true"></span></a>
+          <h3>Put a file back.</h3><p>Open its receipt and choose Restore. Check the original path. Return one file or the whole batch. If the path is taken, choose a new name.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="faq wrap" id="faq" aria-labelledby="faq-title">
+    <h2 id="faq-title">Questions</h2>
+    <dl>
+      <div><dt>What does {{app}} read?</dt><dd>File names, types, a short text excerpt and the first page of text PDFs, in the folder you choose.</dd></div>
+      <div><dt>What does it store?</dt><dd>Receipts and filing history, in a local database.</dd></div>
+      <div><dt>Can anything leave my Mac?</dt><dd>Not through {{app}}. It has no network access. Your own sync, backup or Time Machine tools can still copy your folders.</dd></div>
+      <div><dt>Does it use AI?</dt><dd>Not in this download.</dd></div>
+      <div><dt>Does {{app}} move files by itself?</dt><dd>Only if you turn on Smart Organize. You approve a schedule first. Manual batches always need your approval.</dd></div>
+    </dl>
+  </section>
+  <section class="project wrap" id="project" aria-labelledby="project-title">
+    <div class="project-intro"><img src="assets/mark.png" width="66" height="66" loading="lazy" alt=""><h2 id="project-title">Get {{app}}.</h2><p>A native Swift app. This build has no network access and no AI model. Previews and history are made and kept on your Mac.</p>
+      <a class="button" href="{{download_url}}"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2v9M5 7.5 9 11.5 13 7.5M3 15h12"/></svg>Download for Mac</a>
+    </div>
+    <div class="project-info"><h3>About this download</h3>
+      <dl>
+        <div><dt>Version</dt><dd><a href="{{release_url}}">{{version}}</a></dd></div>
+        <div><dt>Requires</dt><dd>Apple silicon, macOS {{macos}}+</dd></div>
+        <div><dt>Network access</dt><dd>None (sandbox)</dd></div>
+        <div><dt>Build</dt><dd>Release, rules only</dd></div>
+        <div><dt>Signing</dt><dd>Local, not notarized</dd></div>
+        <div><dt>Licence</dt><dd>Sustainable Use License</dd></div>
+        <div><dt>Releases</dt><dd><a href="{{releases_url}}">All releases on GitHub</a></dd></div>
+        <div><dt>Source code</dt><dd><a href="{{source_url}}">{{source_label}}</a></dd></div>
+      </dl>
+      <p class="license-line">The source code is public under the Sustainable Use License. Read it before you run it.</p>
+      <details id="install" open><summary>Installation notes</summary><p>The download is {{app}}.zip from the latest GitHub release. Its release page lists the SHA-256 checksum. Unzip the file. Move {{app}} to Applications. Open it once. macOS will block it, because Apple has not notarized this app. Open System Settings, choose Privacy &amp; Security, then choose Open Anyway. The sandbox limits stay the same. You can also build {{app}} from source.</p></details>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <a class="brand" href="#top"><img src="assets/mark.png" width="29" height="29" loading="lazy" alt=""><span>{{app}}</span></a>
+    <nav class="flinks" aria-label="Footer"><a href="#privacy">Privacy</a><a href="{{source_url}}">Source</a><span>Sustainable Use License</span><a href="{{release_url}}">Version {{version}}</a><a href="#top">Back to top ↑</a></nav>
+  </div>
+</footer>
+<dialog aria-labelledby="image-title">
+  <div class="viewer-bar"><strong id="image-title">Screenshot</strong><span class="viewer-count"></span><button type="button" class="close" aria-label="Close" autofocus>✕</button></div>
+  <div class="viewer-stage">
+    <button type="button" class="viewer-nav prev" aria-label="Previous image">‹</button>
+    <div class="viewer-scroll"><img class="viewer-img" alt=""></div>
+    <button type="button" class="viewer-nav next" aria-label="Next image">›</button>
+  </div>
+</dialog>
+</body>
+</html>

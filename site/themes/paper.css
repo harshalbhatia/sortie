@@ -1,0 +1,31 @@
+/* Paper: editorial serif, warm newsprint, hairline rules. */
+:root { --ink: #1f1b16; --muted: #5f574c; --paper: #f5f0e6; --lilac: #f5f0e6; --plum: #1f1b16; --rule: #cfc5b4;
+  --display: "New York", ui-serif, "Iowan Old Style", Georgia, serif; }
+.mast { border-bottom: 1px solid var(--ink); }
+.brand { font-weight: 600; letter-spacing: -.03em; }
+h1 { font-weight: 500; letter-spacing: -.045em; font-style: italic; }
+h2 { font-weight: 500; letter-spacing: -.035em; }
+h3 { font-weight: 600; letter-spacing: -.02em; }
+.hero { border-bottom: 1px solid var(--ink); }
+.hero-copy p, .model-note p { color: var(--muted); }
+.button { background: var(--ink); color: var(--paper); border-color: var(--ink); border-radius: 999px; box-shadow: none; }
+.button:hover { background: #3a3329; }
+.nav-download { border-color: var(--ink); }
+.eyebrow { color: var(--ink); font-family: ui-monospace, "SF Mono", Menlo, monospace; font-weight: 500; letter-spacing: .02em; }
+.privacy { border-color: var(--ink); }
+.privacy-head h2 { font-size: clamp(44px, 5.6vw, 88px); }
+.privacy-points li { border-top: 1px solid var(--ink); }
+.privacy-points h3 { font-style: italic; }
+.model-note { background: transparent; border: 1px solid var(--ink); border-radius: 0; }
+.tabs { background: transparent; border: 1px solid var(--ink); border-radius: 999px; }
+.tabs button { border-radius: 999px; }
+.tabs button[aria-selected=false]:hover { background: #e9e1d2; }
+.capture { background: #ebe3d4; border-radius: 0; }
+.capture img { border-color: var(--rule); box-shadow: 0 1px 0 var(--rule), 0 18px 40px -18px #1f1b1666; }
+.details-band { color: var(--paper); }
+.detail-shot { border-radius: 0; background: #ebe3d4; }
+article:nth-child(2) .detail-shot { background: #e8d6a9; }
+article p { color: #d9d0bf; }
+.hero-art { padding: clamp(10px, 1.4vw, 18px); background: #fffdf8; border: 1px solid var(--ink); box-shadow: 10px 10px 0 #e8d6a9; margin-block: 24px; transform: rotate(1.2deg); }
+.hero-art img { mask-image: none; }
+@media(max-width: 620px) { .tabs, .tabs button { border-radius: 14px; } }
